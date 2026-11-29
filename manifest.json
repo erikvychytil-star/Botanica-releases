@@ -6,11 +6,11 @@
       "id": "Terrarium",
       "kind": "MODULE GARDEN",
       "blurb": "Nadplugin: Topiary, Glade, Runners, Herbarium, Grower, Compost, Breeze, Mycelium, Spore, Photosynthesis, Pollinator, Rootwork, Rot Garden a Symbiosis jako moduly ve stromu. Sériově, paralelně, L/R, M/S, pásma a punch/body.",
-      "version": "0.9.2",
-      "notes": "Herbarium modul: transienty projdou, čistší zvuk.",
-      "url": "plugins/Terrarium-0.9.2.zip",
-      "sha256": "a8d691fc157eaa3bbe7584d3787fcd3b21e3133ff5031946ed7a837609644ff9",
-      "size": 3448960,
+      "version": "0.9.3",
+      "notes": "Herbarium modul: čistší OVERGROWTH.",
+      "url": "plugins/Terrarium-0.9.3.zip",
+      "sha256": "783a4f7eda89f1b9772afe7a489955c353e07ddfa2e636d34b4545f1da98d192",
+      "size": 3449325,
       "image": "images/Terrarium.png"
     },
     {
@@ -20,7 +20,7 @@
       "version": "0.4.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Topiary-0.4.2.zip",
-      "sha256": "b69b218559c1d1d0e5c5a1b903afdf8150b2c38b79deb5c37b1e0a357f88a876",
+      "sha256": "b009ecdebf059dd4d4b61f2f3b21bc6837eed75d1223500aca23461ca2cf39c4",
       "size": 1804370,
       "image": "images/Topiary.png"
     },
@@ -31,7 +31,7 @@
       "version": "0.3.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Glade-0.3.2.zip",
-      "sha256": "8e2836d0cf93a2ec7a951f8b18bbe86be4d4dd0f5048d6655b45ef9657d4cf49",
+      "sha256": "3109bc28d0f9b8211adba87a9c3db38b762d26d1695bc0c07ed775e56ff47a7b",
       "size": 2332049,
       "image": "images/Glade.png"
     },
@@ -42,7 +42,7 @@
       "version": "0.2.4",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Runners-0.2.4.zip",
-      "sha256": "081e9759b42fbec471ab1e6fcacb26755be8726bd98692a39799239a908e19d6",
+      "sha256": "f91fcd21af9d6f5c9def6197d03e7464a3c2d3e6997585b7cadc060a7b97270d",
       "size": 1754699,
       "image": "images/Runners.png"
     },
@@ -50,11 +50,11 @@
       "id": "Herbarium",
       "kind": "COMPRESSOR",
       "blurb": "9 kompresorů: 1176, LA-2A, 175, Fairchild, SSL, OTT a moderní režimy.",
-      "version": "0.4.0",
-      "notes": "Transienty projdou: výstupní stupně mají headroom jako hardware (dřív ořezávaly špičky o 3 dB) a FET/175/670 mají druhý, jemnější pól obálky. Pomalý attack teď dává punch, zkreslení je o řád nižší.",
-      "url": "plugins/Herbarium-0.4.0.zip",
-      "sha256": "867b8f9e174f27d44623b6a08644d081c86ccb10fa75cd124eb9a13c56eb76a1",
-      "size": 1753335,
+      "version": "0.4.1",
+      "notes": "OVERGROWTH čistší: výstup už neořezává údery, které po zesílení pásem přelezou přes 0 dB (dřív až 3,5 % zkreslení), a prahy mají měkká kolena.",
+      "url": "plugins/Herbarium-0.4.1.zip",
+      "sha256": "5f1d24a703cdf303904f6acecbfef7aa60ed6082b07ff61a4e2ffbfaf0a0b42e",
+      "size": 1753553,
       "image": "images/Herbarium.png"
     },
     {
@@ -64,7 +64,7 @@
       "version": "0.5.4",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Grower-0.5.4.zip",
-      "sha256": "5b0040c339700f00e52198f631d91dd6babdca12f2a4004fce7c7ae2332b4fb4",
+      "sha256": "53a102bad51570455fa8338bbd806f2bed83642135b82e2ab96e596e2a15e952",
       "size": 1787093,
       "image": "images/Grower.png"
     },
@@ -75,7 +75,7 @@
       "version": "0.2.4",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Compost-0.2.4.zip",
-      "sha256": "375c25ecbb464d89192eb0838a2a8684471b003ff327e57530c3333cb829760e",
+      "sha256": "911fcc6dac57f944d242f8a0eaab5872dcfeea782db9c4acf9967441491b8deb",
       "size": 1747170,
       "image": "images/Compost.png"
     },
@@ -86,7 +86,7 @@
       "version": "0.2.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Breeze-0.2.2.zip",
-      "sha256": "382f2a3b720b2e3dd6be5da295ca4044f878d2d486ee6eaf160ae44331d78f8f",
+      "sha256": "5f9906a4bf4e33e8c731e1900311c7cb6994a9084bd23cc03e7a0b37b67770cd",
       "size": 1736867,
       "image": "images/Breeze.png"
     },
@@ -97,7 +97,7 @@
       "version": "0.1.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Mycelium-0.1.2.zip",
-      "sha256": "9527837bb8ffc75953122678337d162eb320eb5149123e66bbf2fdeba1e9019e",
+      "sha256": "4ceba35552f526fb84e6ec8e5da2e672993685bdc7eccc1fcfa81a0d49e74954",
       "size": 1697538,
       "image": "images/Mycelium.png"
     },
@@ -108,7 +108,7 @@
       "version": "0.1.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Spore-0.1.2.zip",
-      "sha256": "12c367249d63905920c4030faaea6c337c0be7dddf34bd73e57ebd1d322e9bf3",
+      "sha256": "ea5a42e8b6876db6bf12acc09a7bdfaf22e16cc44ef91bcecaec94864b8fdd37",
       "size": 1693317,
       "image": "images/Spore.png"
     },
@@ -119,7 +119,7 @@
       "version": "0.1.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Photosynthesis-0.1.2.zip",
-      "sha256": "098104c52ded7cc8d549a4b6cecc0187da726229da6cf34ec7f280c7d6d5ffb1",
+      "sha256": "2d52d41cf99229530b76601de8397cb0ca8b5fb76c60798bda5a0663b19fb527",
       "size": 1840404,
       "image": "images/Photosynthesis.png"
     },
@@ -130,7 +130,7 @@
       "version": "0.1.3",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Pollinator-0.1.3.zip",
-      "sha256": "1e38f336835202ebd5ed2b0d7f745e31cf59682ced5217cd1c5aac8b16a35828",
+      "sha256": "c8af7eb83e6a68dfcfdf710d1ad5cad2565e70777e17e992986cd51394af3ca7",
       "size": 1711667,
       "image": "images/Pollinator.png"
     },
@@ -141,7 +141,7 @@
       "version": "0.1.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Rootwork-0.1.2.zip",
-      "sha256": "aae8dba7255d246d05977456fe2ca361c5818c1d8d97928a1ae0e00142760cfb",
+      "sha256": "fab20f042cd4ebdf797e2fa1473017aa2cc54c67b47646f8efb019e1cef75fa3",
       "size": 1694900,
       "image": "images/Rootwork.png"
     },
@@ -152,7 +152,7 @@
       "version": "0.1.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/RotGarden-0.1.2.zip",
-      "sha256": "c126aeb129767b738e87139eb4c80e7d3a254f213a16a0245f4cb60729188642",
+      "sha256": "706df6bd05239d553d23eb6a6cf88fcb995b7fe2e8f1e13707d45276c3583967",
       "size": 1689554,
       "image": "images/RotGarden.png"
     },
@@ -163,7 +163,7 @@
       "version": "0.1.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Symbiosis-0.1.2.zip",
-      "sha256": "bab373538f68aa57fc32b662c2cabfe127d20388872e2cce1e192eebead32f2d",
+      "sha256": "6aa78b283b668c59033f657d9428c3aed5a6d6c4586d53b027d423077b0c30bf",
       "size": 1710281,
       "image": "images/Symbiosis.png"
     },
@@ -174,7 +174,7 @@
       "version": "0.1.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/SeedBank-0.1.2.zip",
-      "sha256": "730679f739ee8f16d921c137f6ceae232a2a4dc1a1a5c5fd753ee85a1f6941fe",
+      "sha256": "9219a7af63844a4bdff27edf512a6d0cba7e4af401e9f4fa664fd2e7c4872530",
       "size": 1698892,
       "image": "images/SeedBank.png"
     },
@@ -185,7 +185,7 @@
       "version": "0.3.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Trellis-0.3.2.zip",
-      "sha256": "25cc99d9b48ba5b7ee2a8ce3e28775eec7a043e71cbd99899e8277ae58bd3712",
+      "sha256": "e46c1204f4a3428ae2ee094636883e7a0e575ee092a129495b493e8e03ccaef7",
       "size": 1717552,
       "image": "images/Trellis.png"
     },
@@ -196,7 +196,7 @@
       "version": "0.1.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Dormancy-0.1.2.zip",
-      "sha256": "9e1a02df983bab49767d6bde2753af88039fae4b1a241f53e370382d6d3ae617",
+      "sha256": "160b93e4cab5e5372104eab66e518441aaa32cbc550758331d5cb51cf15a2b86",
       "size": 1699413,
       "image": "images/Dormancy.png"
     },
@@ -207,7 +207,7 @@
       "version": "0.3.2",
       "notes": "Větší a čitelnější písmo, okno se otevírá na 100 % a pamatuje si velikost, na kterou ho roztáhneš.",
       "url": "plugins/Unfurl-0.3.2.zip",
-      "sha256": "3d84d995849584f87111828fb865817267b04a55318b9d9feee59fb972c5343b",
+      "sha256": "9907afab9ea6f31a8f5bd811839a73b4ef314a9a6fa9ddc5e70552e2b2730f8b",
       "size": 2124214,
       "image": "images/Unfurl.png"
     }
@@ -216,6 +216,6 @@
     "version": "1.0.2",
     "notes": "Větší a čitelnější písmo.",
     "url": "nursery/Nursery-1.0.2.zip",
-    "sha256": "51cad8d3faa8d0b0bb620990c98382dfa24c2fc91566f5a4a3b88c22d78c31f8"
+    "sha256": "7dba5bc894688d41d91f22d7bd57e4ad009739d52b03b9c68aff2b69555e80ed"
   }
 }

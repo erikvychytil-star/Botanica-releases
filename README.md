@@ -18,11 +18,11 @@ Pak v Cubase dej **Studio → VST Plug-in Manager → Rescan**, případně Cuba
 
 | Plugin | Typ | Verze | Co umí |
 |---|---|---|---|
-| **Terrarium** | MODULE GARDEN | 0.9.2 | Nadplugin: Topiary, Glade, Runners, Herbarium, Grower, Compost, Breeze, Mycelium, Spore, Photosynthesis, Pollinator, Rootwork, Rot Garden a Symbiosis jako moduly ve stromu. Sériově, paralelně, L/R, M/S, pásma a punch/body. |
+| **Terrarium** | MODULE GARDEN | 0.9.3 | Nadplugin: Topiary, Glade, Runners, Herbarium, Grower, Compost, Breeze, Mycelium, Spore, Photosynthesis, Pollinator, Rootwork, Rot Garden a Symbiosis jako moduly ve stromu. Sériově, paralelně, L/R, M/S, pásma a punch/body. |
 | **Topiary** | EQ | 0.4.2 | 6 ekvalizérů: 24pásmový CANOPY, suppressor WEEDER, SSL, Pultec, API a Manley styl. |
 | **Glade** | REVERB | 0.3.2 | 9 reverbů: plate, pružiny, hall, komora, room, shimmer, ambient s freeze, gated a konvoluce. |
 | **Runners** | DELAY | 0.2.4 | 8 delayů: pásek, BBD, dub, digitál, multitap, reverse, pitch a granular. |
-| **Herbarium** | COMPRESSOR | 0.4.0 | 9 kompresorů: 1176, LA-2A, 175, Fairchild, SSL, OTT a moderní režimy. |
+| **Herbarium** | COMPRESSOR | 0.4.1 | 9 kompresorů: 1176, LA-2A, 175, Fairchild, SSL, OTT a moderní režimy. |
 | **Grower** | MULTI-FX | 0.5.4 | Multiefekt s jedním velkým knobem GROW: EQ, komprese, saturace, distorze, modulace, delay a reverb. |
 | **Compost** | SATURATION | 0.2.4 | 6 saturací (pásek, elektronka, transformátor, pult, fuzz, lo-fi) i vícepásmově. |
 | **Breeze** | MODULATION | 0.2.2 | 9 modulací: chorus, flanger, phaser, tremolo, vibrato, Leslie a 3 psychoakustické (orbit, barberpole, binaurální beats). |
